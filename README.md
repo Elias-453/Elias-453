@@ -1,6 +1,6 @@
 <div align="center">
 
-# Salut, je suis Yanis Nouri 
+# Salut, je suis Yanis Nouri 👋
 
 ### Étudiant en Bachelor d'ingénierie informatique @ IONIS SUPINFO Paris
 **Développement web · Cybersécurité · Analyse de données**
@@ -74,6 +74,12 @@
 - Conception et configuration de réseaux sécurisés sous **Cisco Packet Tracer** : segmentation, VLAN, ACL, routage statique et dynamique, pare-feu de base.
 - Analyse du trafic réseau et détection d'anomalies.
 - Entraînement pratique sur **TryHackMe** (pseudo : `nouriyanispro77`) et sur les wargames **OverTheWire (Bandit)**.
+
+---
+
+## 🎓 Formation
+
+**Baccalauréat général**, mention Assez Bien · spécialités SVT et Mathématiques
 
 ---
 
